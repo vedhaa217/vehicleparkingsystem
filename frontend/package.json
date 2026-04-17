@@ -1,0 +1,10 @@
+{
+  "name": "vehicle-parking-frontend",
+  "version": "1.0.0",
+  "description": "Vehicle Parking System Frontend",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "dev": "python -m http.server 3000"
+  }
+}
